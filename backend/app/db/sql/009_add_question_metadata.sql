@@ -1,0 +1,3 @@
+ALTER TABLE interview_questions
+    ADD COLUMN IF NOT EXISTS question_type VARCHAR(100),
+    ADD COLUMN IF NOT EXISTS topic VARCHAR(100);

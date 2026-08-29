@@ -1,0 +1,2 @@
+ALTER TABLE compensation
+    ADD COLUMN IF NOT EXISTS role VARCHAR(255);
